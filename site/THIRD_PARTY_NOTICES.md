@@ -8,7 +8,7 @@ license CascadeAuth proprietary source or binary code.
 
 ===============================================================================
 Package: Go standard library
-Version: go1.27.3
+Version: go1.27.4
 Detected license: BSD-3-Clause
 Versioned license source: https://go.dev/LICENSE
 

@@ -15,9 +15,9 @@
   },
   "schema_version": 1,
   "sidecar": {
-    "bundle_digest": "sha256:9bbd5ac596ea28a66359c1e2a0a256425f24bea5c1475c80535a5bd6ca12c663",
-    "image_digest": "sha256:f513816a2d0ed2a619820a1e5ce2f3d7b3ecf693dc7c0e30fa8383988947054e",
+    "bundle_digest": "sha256:7566a08c1950dbac24aff7d92acdf1571329927fade9ca0a9165cbe94c86d2c2",
+    "image_digest": "sha256:170b4abf4ecd78998071ff48eb3beadde253a0e85c56e2a63333561caa83379a",
     "url": "https://hub.docker.com/r/cascadeauth/aac-sidecar/",
-    "version": "v0.5.7"
+    "version": "v0.5.8"
   }
 }

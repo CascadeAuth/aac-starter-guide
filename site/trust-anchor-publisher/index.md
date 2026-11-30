@@ -2,7 +2,7 @@ Canonical: https://docs.cascadeauth.com/trust-anchor-publisher/
 
 Applies to: aac-trust-anchor-publisher 0.2.3
 
-Documentation revision: 9a23ce0031df73d719ddfb20d1cfff0f44775d26
+Documentation revision: f83f1e7fda94e37d19c8a37b8f27226cfb305a98
 
 ---
 

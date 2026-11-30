@@ -1,8 +1,8 @@
 Canonical: https://docs.cascadeauth.com/sidecar/
 
-Applies to: AAC Sidecar v0.5.7
+Applies to: AAC Sidecar v0.5.8
 
-Documentation revision: 9a23ce0031df73d719ddfb20d1cfff0f44775d26
+Documentation revision: f83f1e7fda94e37d19c8a37b8f27226cfb305a98
 
 ---
 
@@ -19,8 +19,8 @@ Get the released container and its operating guide from
 [AAC Sidecar on Docker Hub](https://hub.docker.com/r/cascadeauth/aac-sidecar/):
 
 ```bash
-docker pull docker.io/cascadeauth/aac-sidecar:v0.5.7
-docker run --rm docker.io/cascadeauth/aac-sidecar:v0.5.7 -version
+docker pull docker.io/cascadeauth/aac-sidecar:v0.5.8
+docker run --rm docker.io/cascadeauth/aac-sidecar:v0.5.8 -version
 ```
 
 Continue with [download and installation options](https://docs.cascadeauth.com/sidecar/install/) for the

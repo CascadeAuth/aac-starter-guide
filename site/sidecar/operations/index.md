@@ -1,8 +1,8 @@
 Canonical: https://docs.cascadeauth.com/sidecar/operations/
 
-Applies to: AAC Sidecar v0.5.7
+Applies to: AAC Sidecar v0.5.8
 
-Documentation revision: 9a23ce0031df73d719ddfb20d1cfff0f44775d26
+Documentation revision: f83f1e7fda94e37d19c8a37b8f27226cfb305a98
 
 ---
 
@@ -480,7 +480,7 @@ Developer-binary uninstall:
 
 ```bash
 rm "${HOME}/.local/bin/aac-sidecar"
-rm -rf "${HOME}/.local/lib/aac-sidecar/releases/v0.5.7"
+rm -rf "${HOME}/.local/lib/aac-sidecar/releases/v0.5.8"
 ```
 
 Do not use those commands for an operator-owned production directory or state

@@ -1,8 +1,8 @@
 Canonical: https://docs.cascadeauth.com/sidecar/install/
 
-Applies to: AAC Sidecar v0.5.7
+Applies to: AAC Sidecar v0.5.8
 
-Documentation revision: 9a23ce0031df73d719ddfb20d1cfff0f44775d26
+Documentation revision: f83f1e7fda94e37d19c8a37b8f27226cfb305a98
 
 ---
 
@@ -14,8 +14,8 @@ page includes the image tags, pull instructions and the public operating guide.
 Use a released version, then choose how to run it beside your agent.
 
 ```bash
-docker pull docker.io/cascadeauth/aac-sidecar:v0.5.7
-docker run --rm docker.io/cascadeauth/aac-sidecar:v0.5.7 -version
+docker pull docker.io/cascadeauth/aac-sidecar:v0.5.8
+docker run --rm docker.io/cascadeauth/aac-sidecar:v0.5.8 -version
 ```
 
 The version command confirms the downloaded executable; it does not start a
@@ -36,9 +36,9 @@ configuration template, license and operating documentation.
 [Install ORAS](https://oras.land/docs/installation/) to download the bundle:
 
 ```bash
-mkdir aac-sidecar-v0.5.7
-cd aac-sidecar-v0.5.7
-oras pull docker.io/cascadeauth/aac-sidecar:v0.5.7-bundle
+mkdir aac-sidecar-v0.5.8
+cd aac-sidecar-v0.5.8
+oras pull docker.io/cascadeauth/aac-sidecar:v0.5.8-bundle
 ```
 
 Choose the archive matching your operating system and CPU. On Ubuntu, if
@@ -48,7 +48,7 @@ to check signatures or checksums before extraction, use the
 [release verification procedure](https://docs.cascadeauth.com/sidecar/reference/verification/#verify-the-standalone-bundle).
 
 ```bash
-version=v0.5.7
+version=v0.5.8
 platform=linux_amd64  # choose the matching platform listed above
 install_root="${HOME}/.local/lib/aac-sidecar/releases/${version}"
 
