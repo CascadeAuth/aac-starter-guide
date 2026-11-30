@@ -2,7 +2,7 @@ Canonical: https://docs.cascadeauth.com/control-plane/
 
 Applies to: Hosted AAC Control Plane · developer beta
 
-Documentation revision: c91ba3fb10dec19862e58be3d2c1d9ae8ef08599
+Documentation revision: 9a23ce0031df73d719ddfb20d1cfff0f44775d26
 
 ---
 

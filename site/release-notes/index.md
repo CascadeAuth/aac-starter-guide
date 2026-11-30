@@ -2,7 +2,7 @@ Canonical: https://docs.cascadeauth.com/release-notes/
 
 Applies to: AAC Sidecar v0.5.7
 
-Documentation revision: c91ba3fb10dec19862e58be3d2c1d9ae8ef08599
+Documentation revision: 9a23ce0031df73d719ddfb20d1cfff0f44775d26
 
 ---
 
@@ -179,15 +179,6 @@ message left but ended in a remote rejection, a timeout, an uncertain
 delivery or an invalid reply records a `dispatch` failure with that code. No
 change to routes, configuration, signed bytes or the verification verdicts.
 
-## 0.5.7
-
-With central forwarding configured, a successful dispatch whose sender
-verified the receipt now includes a boolean verification result in its central
-metadata. The receipt and business claims remain local. Other outcomes do not
-count as activation. This works with the control-plane onboarding report; see
-[Privacy](https://docs.cascadeauth.com/privacy/#onboarding-and-first-execution).
-Deploy the accepting control plane before using this forwarder version.
-
 ## 0.5.6
 
 A reply message no longer needs a `contextId`. The sidecar required one on
@@ -200,3 +191,18 @@ As its own acceptance policy the sidecar now accepts a reply message without
 the field; when present it must still be a nonempty string, and the task's
 own `id` and `contextId` stay required. No change to routes, configuration,
 signed bytes or the verification verdicts.
+
+## 0.5.7
+
+With central forwarding configured, a successful dispatch whose sender
+verified the receipt now includes a boolean verification result in its central
+metadata. The receipt and business claims remain local. Other outcomes do not
+count as activation. This works with the control-plane onboarding report; see
+[Privacy](https://docs.cascadeauth.com/privacy/#onboarding-and-first-execution).
+Deploy the accepting control plane before using this forwarder version.
+
+## 0.5.8
+
+Rebuilt on Go 1.27.4, which fixes an HTTP/1 server crash in the Go standard
+library ([GO-2026-6859](https://pkg.go.dev/vuln/GO-2026-6859)). No change to
+routes, configuration, signed bytes or the verification verdicts.

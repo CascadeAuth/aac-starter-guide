@@ -1,5 +1,5 @@
 {
-  "base_site_sha256": "55cce5a7899b1b8b28893636b8c01479ea458f62cc49096ce7036ceb5fd6ad28",
+  "base_site_sha256": "c89240a60f045d6cff281a7242359ef29b48cbe4d4fc101da51ea44ceaf5c2fa",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "404.html": "76e733e1fcf715935c32b954bcdeb3c23d61dd42c9a56c4c82c18a4a4b5c6e60",
@@ -254,52 +254,52 @@
     "content/sidecar/overview.md": "62832ae5bbe01a26090016cf60955807d057397db7e8015d11fbe8bd175cf099",
     "content/sidecar/privacy.md": "09c9d52ce4fbfa307ed42a47c5f6dd4fa2792ce9629204ba7323beed10f85543",
     "content/sidecar/publisher.md": "32eb427c5f7c06b3f58660513d077d64a778fbd60f8dc758a3a6048f1736998b",
-    "content/sidecar/release-notes.md": "240249fb155b47bfb87bb8f47542984d88797bfcb09521137948678c429efbf9",
+    "content/sidecar/release-notes.md": "f6cd89eda4d0840758d21244ae2c7ca97b63c7704176ba40c44f585d22efa182",
     "content/sidecar/released-components.json": "ea00fa84985a01d4e6605ad19ddb00fef32b8f691f140c2de791e2a43c9299ae",
     "content/sidecar/sidecar.md": "cecec092ba32f68d29ae40f51fdcb9e1bf914bc8e49579b4cccf611d5a61b4b5",
     "content/sidecar/verification.md": "e2505783fa4275e49b07a89a6051905e3111cddf0b85eda2f95a6f608b19e47b",
-    "control-plane/index.html": "d4dbaf2639c3f0c4d3da975bf6a016278d26d29821b96973cc3a49b4eda89152",
-    "control-plane/index.md": "10ba39906607b00c6a3e4f76d06b2e57de4ba1582cf5be5b5a354d47567d705a",
-    "examples/index.html": "fb619966e4f2d38bcb2ab8cb7d82654649c6e73189a847e51770d27fe108d640",
-    "examples/index.md": "65994408befe47b1932527440f2afa3b53d2ff788af751b0cff224f262e1e421",
+    "control-plane/index.html": "f5108a962800eb9750162c610bfe9dfdf51f3d51f108a20d49788284a5beeeb3",
+    "control-plane/index.md": "a74d15932b808256dabf4bc3b21b8d17a541566119abea163a8145461588fcb7",
+    "examples/index.html": "641f5ef1a72e7c7721485063c68a190445689a33390575ab57141175f1cc232c",
+    "examples/index.md": "b48b63c32a236a68d9081bec11b9f7191e4de6ee236a716ae133415e14a2b067",
     "favicon.ico": "7bffc9bfbde665c6eac8a59ead9364d9ba738868f8b5086d9fed2804bf187d3e",
-    "get-started/index.html": "b691a45d90f86d339d31902cd27809841d570c7ba86678f756b463d315ea1cb5",
-    "get-started/index.md": "64d901c7be648c328a5df4e443ee7eb058df62dacb67a50b34535f9641552d2a",
+    "get-started/index.html": "6fb122a7639f2e8005c5b641a55277b1160c7ce7b7bbeb7f1f611d7dd46d0519",
+    "get-started/index.md": "cda1b95202ecf55d7b6d3477352f855b9a23048c33b82b35cf43eb168da9f909",
     "home/index.html": "55a45dd20e242084a8805079aaa8ae8d81b141badb6efc7557531b42c70900ff",
-    "home/index.md": "e271261dcb2bf4bc8e261d7ede709e4a34e1f506a79ba0cb52bf5c02ac8940e1",
-    "index.html": "0293a9189c74f13bdd6b0f50a638be54ececfe93377e2de691d1e5a159b82f60",
-    "index.md": "80be9cd1e36bfed3b75ffbe4b6d7532fc3664f7dd09648cba1da70360284d276",
-    "overview/index.html": "0400b834d4b18e4ecb9fe2536e4d489757da11beb30372d1e821e95402964d5b",
-    "overview/index.md": "85359c36657e8975b8ad14b3a9a92a7862073faa813ad681bb217628e044c6f1",
-    "overview/keys-and-certificates/index.html": "5f90ee674b9bbdbb7f49e3c2827b9a1e60a11e390a01f395fcb6d7c03bc28a63",
-    "overview/keys-and-certificates/index.md": "24a8fd993b2fde13725a487ad3208baa715c9f9050832776dad5f2bb80a4090c",
-    "privacy/index.html": "10569b0baddf9f973ccdcca2741bba259057e4a69984dce40110089170a6fd83",
-    "privacy/index.md": "ffed11af59b6b84dc5a96819933a66b4467796526b7e0e350d595e6eaf892627",
-    "release-notes/index.html": "8cfb6387f36c9ff1bd9f3315fa4eecfc8ae880df6df117e15a909bf5d4ec8dcb",
-    "release-notes/index.md": "5b0dfef86fa15394793bc105735611f0096c47273eb226ca6814ad253604f0d2",
-    "release.json": "ecaf45e714285cac42aa0366382f25c8411b179c38899f79e1fd6cf914dddc3d",
+    "home/index.md": "7154ff05bc3671dac8eddc3602661a5c32224ce35099944be25a26af984eb306",
+    "index.html": "b1246c83fe4fc4060d73236512025b1bffc2ce7939af7ce047798ab1df11cf4b",
+    "index.md": "f05446d193734f48d7e4ba63c16db1c922e1110633ceb1bfb94f831f97d2796e",
+    "overview/index.html": "53fb741195c4a9aa753ffa404fafa9e2c162bfe24722281b9f2c10f3e346625f",
+    "overview/index.md": "29a628f61f9a94024aca3af5c62b3b4d9f439e788fdc4009490dae92f60774d5",
+    "overview/keys-and-certificates/index.html": "b2ed8f60ee59fa607283a8c6ba4876b1c7c57692652add318be56adfda60b247",
+    "overview/keys-and-certificates/index.md": "c0267e32c7c0bb697a600b57401db30070e65ce2d1e7522a457f25d327c9bafa",
+    "privacy/index.html": "9b4f836bce08ceceaf76f50f2aad9c7e806d714ccd0fd43579394ee5332050aa",
+    "privacy/index.md": "46cc6ad91ca1d480d4612ce7120fdcdb2919b58fa3de4045e53d2b3348e77f79",
+    "release-notes/index.html": "549b1aa2daae2e6933c8965fe77a2020040bcf4e200d6e06728514014076cefa",
+    "release-notes/index.md": "f436a5af251439ee2c036e1c1b0beade6eb4501fc11c928e81a814dc5cedb7f4",
+    "release.json": "ccdba518ea7f1c45b9099e9bc4592dce9393e3e2a319fa771daa0df532ed1c57",
     "released-components.json": "376cf4cf487bfd89e8cd171a1d52de634d959e22cda5d5d28562f48ace5928a7",
     "robots.txt": "2b0a7f3b153c9d45f753fa8701f8d6db58bac09dab0462c6d09dd1bc0b7dcbd4",
-    "search-index.json": "f3dae266be5bb8eac618ac8f5124bd835cacf9bca14b386d384888658d74173f",
-    "sidecar-component.json": "14d7944949d95d9c78ba407a6bd41578d8f07a54bd922455e2bb6dd1994a2710",
+    "search-index.json": "77142554ba83074b4dfa1af5045eccb49281198510acbbb4a745ca80790b33d6",
+    "sidecar-component.json": "d65a36c838bd45f3b5a6d276a96db9b209fe8c0d514dab2fd2f790bd8a44d2af",
     "sidecar-config.template.yaml": "7bc04b387e679a6ea5e4ec7ca4c6d47c5c3f3e275bc29c43bead768111b8f29d",
-    "sidecar/a2a/index.html": "e274c7e167ae34b0094c8cfe9a218f3463ba19a1e46dde60520bceaa7a76f5be",
-    "sidecar/a2a/index.md": "b45e11dff1637fb920efe0d929882eb4636d112b966ebd2448f28ef8a6cf3c90",
-    "sidecar/configuration/index.html": "27caa11b68af2c00bc1eeabaaeeef40cc3cb69bc2699b98a05a8128e07dd7693",
-    "sidecar/configuration/index.md": "9339f228ab5096343bdaf7fdc4139fae190e364534f77640fcf55cb8450cc4e8",
-    "sidecar/index.html": "6d40e2e96d0491ea2a95f682f622bc67692e9d82936362990044681cfb3dd622",
-    "sidecar/index.md": "719f4a198ee1abd7d294ec0dc30d20def6092ec90422e3bd98e26a340307a415",
-    "sidecar/install/index.html": "e0a50ac0e6daedf5def661accbbf97de4b13024b2fc8ad241f40f28cfcfc72a4",
-    "sidecar/install/index.md": "182cff779ab507a4c7346e805bf74b2d5419772f93f5a3b9b318d303b4c298a4",
-    "sidecar/integration/index.html": "f001e4f8c6e733caab721644f72a108b323cc727b88a63e6032f198418cc7acb",
-    "sidecar/integration/index.md": "8bd7feb5fa979b0ea9eb3ed9c1b94a322323611542aadc330bdf7f37ec1f9e18",
-    "sidecar/operations/index.html": "b8fa6cd9164ac27da8cb9e606e9275fc68df105e2433be6dcc2daed5d8c17d3e",
-    "sidecar/operations/index.md": "fbc53171702e64e5281ea41d1aeb5c9500812768c0bb56c1bc335606e8fd98e1",
-    "sidecar/reference/verification/index.html": "8ab3d8ef174964fe2af758cc562aa94549ec0e29f4b668ba6b55622b231052a8",
-    "sidecar/reference/verification/index.md": "310809ebbedfea3cb6bed9c91c160162291165fd6818447b1c9d1b7651ce188e",
+    "sidecar/a2a/index.html": "b3268f4f988da0c827dce6d278831d4364bffcf455237f1df92df5184a393036",
+    "sidecar/a2a/index.md": "42018aead67a52320b60fe62be81493a8fc9520782741124c986a64c5428d10d",
+    "sidecar/configuration/index.html": "f0b48b4249b7cf8198364c548973bd232b13c1f359e4c5028c16049a186964ba",
+    "sidecar/configuration/index.md": "3b2173edbfc11723e04dea31da92ebc8b9a2f88720dace4ca3d96dc51289d32c",
+    "sidecar/index.html": "779f9227cb4fdb34aace8a8931bee4bec776b244b4a9ccc5c22b1c553eff6126",
+    "sidecar/index.md": "d54c1fbb82290e0c6a9d24ec4e9eeb3c04d6acddb865d304f2ae9e70c84b1c9d",
+    "sidecar/install/index.html": "213eba6599345d32d0ec737a091453486cd6bc7acdf54163f7e381f5759e7562",
+    "sidecar/install/index.md": "df0f05af19aee2e039281ebf6fb6f4da5a556e9a0faacd81759525640452fe25",
+    "sidecar/integration/index.html": "bac6043154d5df1921b1778edac723a44721c4a0dd056c7743cdd7096c57cb91",
+    "sidecar/integration/index.md": "7d6f7a6e940844c50e7c8952baa877f22cbc61833e94fdb6cf1de13eeac27f91",
+    "sidecar/operations/index.html": "885593e851c70506595e2be24ee7f9ffa311924e18edbaf2d4c737aff1694af9",
+    "sidecar/operations/index.md": "0a3d549b0cf28b6216ade28bcfb0bb47420d6e4374eadbcbaa9c1e2b11c56967",
+    "sidecar/reference/verification/index.html": "d7b0344ae9fdf5f161f1de885056c3b7385cbdba0e6f00bb48102e10fe97fe11",
+    "sidecar/reference/verification/index.md": "d1f4a3655383347d997fc8efc9ca64e8c933b606854ec000baf78ceeb1f17b91",
     "sitemap.xml": "91d6d4370d5459ed089f4272d235cd5f699a7131f8a56fa4276b4995b28672a5",
-    "trust-anchor-publisher/index.html": "a355bf66d56225868e772f494aa5343e3a1363e4a7c2a2e7d88373ff5cc10ea1",
-    "trust-anchor-publisher/index.md": "e2bf3d4fc3f0b30865101d101681ea95619607a4c20377fea9197299e3179633"
+    "trust-anchor-publisher/index.html": "3c3cfd6993cf4415714c53600ad60c9d0672291842ae61b36003267000fb8cd7",
+    "trust-anchor-publisher/index.md": "673f5da0d2048b9ee069194756c80450b61bbca7e95453d4b7a9e0516dab1d70"
   },
   "forwarding": {},
   "pages": {
@@ -309,8 +309,8 @@
       "description": "Learn AAC, configure a tenant and investigate an execution.",
       "metadata_sha256": "25d2c2da3547c3ef6bc97532a35aa92aea5151b3d981e75185e2ae8eefba2545",
       "output_sha256": {
-        "html": "0293a9189c74f13bdd6b0f50a638be54ececfe93377e2de691d1e5a159b82f60",
-        "md": "80be9cd1e36bfed3b75ffbe4b6d7532fc3664f7dd09648cba1da70360284d276"
+        "html": "b1246c83fe4fc4060d73236512025b1bffc2ce7939af7ce047798ab1df11cf4b",
+        "md": "f05446d193734f48d7e4ba63c16db1c922e1110633ceb1bfb94f831f97d2796e"
       },
       "route": "/",
       "section": "Home",
@@ -1247,8 +1247,8 @@
       "description": "Connect to AAC's shared API service for identity, public trust and execution queries.",
       "metadata_sha256": "c32e8541eb9be36bb4b272244595ef37179c1d3dc09de342571e68bd4a974b02",
       "output_sha256": {
-        "html": "d4dbaf2639c3f0c4d3da975bf6a016278d26d29821b96973cc3a49b4eda89152",
-        "md": "10ba39906607b00c6a3e4f76d06b2e57de4ba1582cf5be5b5a354d47567d705a"
+        "html": "f5108a962800eb9750162c610bfe9dfdf51f3d51f108a20d49788284a5beeeb3",
+        "md": "a74d15932b808256dabf4bc3b21b8d17a541566119abea163a8145461588fcb7"
       },
       "route": "/control-plane/",
       "section": "Control Plane",
@@ -1261,8 +1261,8 @@
       "description": "Public example repositories you clone and run against the developer beta.",
       "metadata_sha256": "920e44c7aa64e4627a2aa7d0cdf692af88daf662ea9a793b672d1a8ebc8ec700",
       "output_sha256": {
-        "html": "fb619966e4f2d38bcb2ab8cb7d82654649c6e73189a847e51770d27fe108d640",
-        "md": "65994408befe47b1932527440f2afa3b53d2ff788af751b0cff224f262e1e421"
+        "html": "641f5ef1a72e7c7721485063c68a190445689a33390575ab57141175f1cc232c",
+        "md": "b48b63c32a236a68d9081bec11b9f7191e4de6ee236a716ae133415e14a2b067"
       },
       "route": "/examples/",
       "section": "Examples",
@@ -1275,8 +1275,8 @@
       "description": "Run a first authenticated reservation with Docker.",
       "metadata_sha256": "4c8105f300a722e00213eb684a538c6a33dc309e6fbfc60888a6d6fb9ab36b73",
       "output_sha256": {
-        "html": "b691a45d90f86d339d31902cd27809841d570c7ba86678f756b463d315ea1cb5",
-        "md": "64d901c7be648c328a5df4e443ee7eb058df62dacb67a50b34535f9641552d2a"
+        "html": "6fb122a7639f2e8005c5b641a55277b1160c7ce7b7bbeb7f1f611d7dd46d0519",
+        "md": "cda1b95202ecf55d7b6d3477352f855b9a23048c33b82b35cf43eb168da9f909"
       },
       "route": "/get-started/",
       "section": "Get started",
@@ -1290,7 +1290,7 @@
       "metadata_sha256": "487a2f7af917e526e43dd983b7ad07651bfc56c319e94a3cb6bc2c5aea5d9256",
       "output_sha256": {
         "html": "55a45dd20e242084a8805079aaa8ae8d81b141badb6efc7557531b42c70900ff",
-        "md": "e271261dcb2bf4bc8e261d7ede709e4a34e1f506a79ba0cb52bf5c02ac8940e1"
+        "md": "7154ff05bc3671dac8eddc3602661a5c32224ce35099944be25a26af984eb306"
       },
       "route": "/home/",
       "section": "Home",
@@ -1303,8 +1303,8 @@
       "description": "Delegated authority, local verification and the limits of receipts.",
       "metadata_sha256": "070f83234ce4c5545745ffc0efeaac1819abd517e11d65b04424dbe2140c764b",
       "output_sha256": {
-        "html": "0400b834d4b18e4ecb9fe2536e4d489757da11beb30372d1e821e95402964d5b",
-        "md": "85359c36657e8975b8ad14b3a9a92a7862073faa813ad681bb217628e044c6f1"
+        "html": "53fb741195c4a9aa753ffa404fafa9e2c162bfe24722281b9f2c10f3e346625f",
+        "md": "29a628f61f9a94024aca3af5c62b3b4d9f439e788fdc4009490dae92f60774d5"
       },
       "route": "/overview/",
       "section": "Overview",
@@ -1317,8 +1317,8 @@
       "description": "Trust material, custody and lifecycle.",
       "metadata_sha256": "3c53ef77a4dfc031cf1c56f2aea9f1b3d20b450f39d8c119f2a72aa7ae36ced5",
       "output_sha256": {
-        "html": "5f90ee674b9bbdbb7f49e3c2827b9a1e60a11e390a01f395fcb6d7c03bc28a63",
-        "md": "24a8fd993b2fde13725a487ad3208baa715c9f9050832776dad5f2bb80a4090c"
+        "html": "b2ed8f60ee59fa607283a8c6ba4876b1c7c57692652add318be56adfda60b247",
+        "md": "c0267e32c7c0bb697a600b57401db30070e65ce2d1e7522a457f25d327c9bafa"
       },
       "route": "/overview/keys-and-certificates/",
       "section": "Overview",
@@ -1331,8 +1331,8 @@
       "description": "What the documentation site records about a visit, why, and for how long.",
       "metadata_sha256": "1addef9451c8dd872cc120c0d8e11e3cbf2857eeedfa00cdd2b42eedc68f1277",
       "output_sha256": {
-        "html": "10569b0baddf9f973ccdcca2741bba259057e4a69984dce40110089170a6fd83",
-        "md": "ffed11af59b6b84dc5a96819933a66b4467796526b7e0e350d595e6eaf892627"
+        "html": "9b4f836bce08ceceaf76f50f2aad9c7e806d714ccd0fd43579394ee5332050aa",
+        "md": "46cc6ad91ca1d480d4612ce7120fdcdb2919b58fa3de4045e53d2b3348e77f79"
       },
       "route": "/privacy/",
       "section": "Privacy",
@@ -1341,12 +1341,12 @@
     },
     "/release-notes/": {
       "applicability": "AAC Sidecar v0.5.7",
-      "content_sha256": "240249fb155b47bfb87bb8f47542984d88797bfcb09521137948678c429efbf9",
+      "content_sha256": "f6cd89eda4d0840758d21244ae2c7ca97b63c7704176ba40c44f585d22efa182",
       "description": "Changes and upgrade guidance by component.",
       "metadata_sha256": "a7e504a9c9ebc17ce4038b799468fcba7d9f1d7603e147e335645182c1dfc59a",
       "output_sha256": {
-        "html": "8cfb6387f36c9ff1bd9f3315fa4eecfc8ae880df6df117e15a909bf5d4ec8dcb",
-        "md": "5b0dfef86fa15394793bc105735611f0096c47273eb226ca6814ad253604f0d2"
+        "html": "549b1aa2daae2e6933c8965fe77a2020040bcf4e200d6e06728514014076cefa",
+        "md": "f436a5af251439ee2c036e1c1b0beade6eb4501fc11c928e81a814dc5cedb7f4"
       },
       "route": "/release-notes/",
       "section": "Release notes",
@@ -1359,8 +1359,8 @@
       "description": "Install a sidecar beside your agent and connect it to AAC.",
       "metadata_sha256": "ddc5c308e825169c6d10a3df5f0d0e4bf86aeade9cf826581fa1b7cb1821292c",
       "output_sha256": {
-        "html": "6d40e2e96d0491ea2a95f682f622bc67692e9d82936362990044681cfb3dd622",
-        "md": "719f4a198ee1abd7d294ec0dc30d20def6092ec90422e3bd98e26a340307a415"
+        "html": "779f9227cb4fdb34aace8a8931bee4bec776b244b4a9ccc5c22b1c553eff6126",
+        "md": "d54c1fbb82290e0c6a9d24ec4e9eeb3c04d6acddb865d304f2ae9e70c84b1c9d"
       },
       "route": "/sidecar/",
       "section": "Sidecar",
@@ -1373,8 +1373,8 @@
       "description": "Receive and send A2A messages under verified delegated authority.",
       "metadata_sha256": "65ea52ef4c4660cc1fe55d2ac374c60d184cde8d118110578419a613a1b0a0df",
       "output_sha256": {
-        "html": "e274c7e167ae34b0094c8cfe9a218f3463ba19a1e46dde60520bceaa7a76f5be",
-        "md": "b45e11dff1637fb920efe0d929882eb4636d112b966ebd2448f28ef8a6cf3c90"
+        "html": "b3268f4f988da0c827dce6d278831d4364bffcf455237f1df92df5184a393036",
+        "md": "42018aead67a52320b60fe62be81493a8fc9520782741124c986a64c5428d10d"
       },
       "route": "/sidecar/a2a/",
       "section": "Sidecar",
@@ -1387,8 +1387,8 @@
       "description": "Configure agents, ingress, trust and durable state.",
       "metadata_sha256": "c706405356fbab185e71a446d60620644c04c14aeb614727605819790e005395",
       "output_sha256": {
-        "html": "27caa11b68af2c00bc1eeabaaeeef40cc3cb69bc2699b98a05a8128e07dd7693",
-        "md": "9339f228ab5096343bdaf7fdc4139fae190e364534f77640fcf55cb8450cc4e8"
+        "html": "f0b48b4249b7cf8198364c548973bd232b13c1f359e4c5028c16049a186964ba",
+        "md": "3b2173edbfc11723e04dea31da92ebc8b9a2f88720dace4ca3d96dc51289d32c"
       },
       "route": "/sidecar/configuration/",
       "section": "Sidecar",
@@ -1401,8 +1401,8 @@
       "description": "Get the sidecar container or standalone binary, then connect it to your agent.",
       "metadata_sha256": "757e4a43293dcfcde1c2c6449ea22e3d07ee0e8aaa45cc0d4061c5dfb4506214",
       "output_sha256": {
-        "html": "e0a50ac0e6daedf5def661accbbf97de4b13024b2fc8ad241f40f28cfcfc72a4",
-        "md": "182cff779ab507a4c7346e805bf74b2d5419772f93f5a3b9b318d303b4c298a4"
+        "html": "213eba6599345d32d0ec737a091453486cd6bc7acdf54163f7e381f5759e7562",
+        "md": "df0f05af19aee2e039281ebf6fb6f4da5a556e9a0faacd81759525640452fe25"
       },
       "route": "/sidecar/install/",
       "section": "Sidecar",
@@ -1415,8 +1415,8 @@
       "description": "Native AAC delivery, agent decisions and pairing authentication.",
       "metadata_sha256": "5733940871a6a1ce29754c81043fb7e1b9a5e18e4cbdc54e1d0a546d4009e083",
       "output_sha256": {
-        "html": "f001e4f8c6e733caab721644f72a108b323cc727b88a63e6032f198418cc7acb",
-        "md": "8bd7feb5fa979b0ea9eb3ed9c1b94a322323611542aadc330bdf7f37ec1f9e18"
+        "html": "bac6043154d5df1921b1778edac723a44721c4a0dd056c7743cdd7096c57cb91",
+        "md": "7d6f7a6e940844c50e7c8952baa877f22cbc61833e94fdb6cf1de13eeac27f91"
       },
       "route": "/sidecar/integration/",
       "section": "Sidecar",
@@ -1429,8 +1429,8 @@
       "description": "Diagnostics, maintenance and evidence verification.",
       "metadata_sha256": "0383b0b98b4995e50f291db4e0db184c26251f85ba65b3179134507e136852c1",
       "output_sha256": {
-        "html": "b8fa6cd9164ac27da8cb9e606e9275fc68df105e2433be6dcc2daed5d8c17d3e",
-        "md": "fbc53171702e64e5281ea41d1aeb5c9500812768c0bb56c1bc335606e8fd98e1"
+        "html": "885593e851c70506595e2be24ee7f9ffa311924e18edbaf2d4c737aff1694af9",
+        "md": "0a3d549b0cf28b6216ade28bcfb0bb47420d6e4374eadbcbaa9c1e2b11c56967"
       },
       "route": "/sidecar/operations/",
       "section": "Sidecar",
@@ -1443,8 +1443,8 @@
       "description": "Optional signature, checksum and build-provenance checks.",
       "metadata_sha256": "a72226da10d6d6f9eb6b8eee17a41589f53b6791f42a2dffce2d6f7498b01977",
       "output_sha256": {
-        "html": "8ab3d8ef174964fe2af758cc562aa94549ec0e29f4b668ba6b55622b231052a8",
-        "md": "310809ebbedfea3cb6bed9c91c160162291165fd6818447b1c9d1b7651ce188e"
+        "html": "d7b0344ae9fdf5f161f1de885056c3b7385cbdba0e6f00bb48102e10fe97fe11",
+        "md": "d1f4a3655383347d997fc8efc9ca64e8c933b606854ec000baf78ceeb1f17b91"
       },
       "route": "/sidecar/reference/verification/",
       "section": "Sidecar",
@@ -1457,8 +1457,8 @@
       "description": "Install, configure and operate your tenant's public-trust publisher.",
       "metadata_sha256": "272274823eda0284c1c43101f26048c8fc31b0cd744a351abb5d0e40c929dba7",
       "output_sha256": {
-        "html": "a355bf66d56225868e772f494aa5343e3a1363e4a7c2a2e7d88373ff5cc10ea1",
-        "md": "e2bf3d4fc3f0b30865101d101681ea95619607a4c20377fea9197299e3179633"
+        "html": "3c3cfd6993cf4415714c53600ad60c9d0672291842ae61b36003267000fb8cd7",
+        "md": "673f5da0d2048b9ee069194756c80450b61bbca7e95453d4b7a9e0516dab1d70"
       },
       "route": "/trust-anchor-publisher/",
       "section": "Trust anchor publisher",
